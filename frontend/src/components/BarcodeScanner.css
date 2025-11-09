@@ -1,0 +1,136 @@
+.barcode-scanner-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.scanner-wrapper {
+  position: relative;
+  width: 100%;
+  background: #000;
+  border-radius: 15px;
+  overflow: hidden;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scanner-area {
+  width: 100%;
+  min-height: 300px;
+  position: relative;
+  z-index: 1;
+}
+
+.scanner-placeholder-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.scanner-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  pointer-events: auto;
+}
+
+.scanner-icon {
+  font-size: 4rem;
+  opacity: 0.5;
+}
+
+.scanner-placeholder p {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.scanner-hint {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.scanner-controls {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.scanner-controls .action-btn {
+  flex: 1;
+  min-width: 150px;
+}
+
+.action-btn.primary {
+  background: linear-gradient(135deg, #2d8659 0%, #1e5d3f 100%);
+  color: white;
+}
+
+.action-btn.secondary {
+  background: white;
+  color: #2d8659;
+  border: 2px solid #2d8659;
+}
+
+.action-btn.secondary:hover {
+  background: #f8f9fa;
+}
+
+.action-btn.stop {
+  background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+  color: white;
+  flex: 1;
+}
+
+.action-btn.stop:hover {
+  background: linear-gradient(135deg, #c82333 0%, #bd2130 100%);
+}
+
+.scan-result-preview {
+  background: #e7f3ff;
+  padding: 1rem;
+  border-radius: 10px;
+  border-left: 4px solid #2d8659;
+  font-size: 0.9rem;
+}
+
+.scan-result-preview p {
+  margin: 0;
+  color: #333;
+}
+
+.error-message {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #dc3545;
+  font-size: 0.9rem;
+  padding: 0.75rem;
+  background: #fff5f5;
+  border-radius: 5px;
+  border-left: 3px solid #dc3545;
+}
+
+/* Override html5-qrcode styles */
+#barcode-scanner video {
+  width: 100% !important;
+  height: auto !important;
+}
+
+#barcode-scanner canvas {
+  display: none;
+}
+
